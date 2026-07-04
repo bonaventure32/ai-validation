@@ -1,7 +1,4 @@
-## Mini-Course: AI/ML Security
-
-This repository is for the [Probably Private YouTube mini-course](https://www.youtube.com/playlist?list=PLJkNSeYcYBlC88vkG58yx3fHSobmCmDw_) to introduce curious technical persons to the field of AI/ML security. In this mini-course, you'll learn:
-
+## 
 - Red Teaming basics
 - Adversarial machine learning
 - Interesting attacks from research
@@ -81,12 +78,11 @@ This repository will introduce external submodules with modifications (coming so
 - [ModelExtraction](https://github.com/ftramer/Steal-ML)
 - [EvadeML-Zoo](https://github.com/mzweilin/EvadeML-Zoo)
 
-To have a look at an earlier version of the course which will work on older versions of Python, check out the [original course repository (2019)](https://resources.oreilly.com/live-training/security-for-machine-learning).
 
 ### Corrections?
 
 If you find any issues in these code examples, feel free to submit an Issue or Pull Request. I appreciate your input!
 
-### Questions?
 
-Reach out to @kjam here or [via the Probably Private contact options](https://probablyprivate.com/about/).
+
+
